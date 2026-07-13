@@ -65,19 +65,20 @@ namespace AssetManagementSystem.Services
             return false;
         }
 
-        // Update Asset
         public bool Update(int id, T updatedAsset)
+{
+    for (int i = 0; i < assets.Count; i++)
+    {
+        if (assets[i].Id == id)
         {
-            for (int i = 0; i < assets.Count; i++)
-            {
-                if (assets[i].Id == id)
-                {
-                    assets[i] = updatedAsset;
-                    return true;
-                }
-            }
-
-            return false;
+            updatedAsset.Id = id;
+            assets[i] = updatedAsset;
+            return true;
         }
     }
+
+    return false;
 }
+        
+        }
+    }
