@@ -1,0 +1,15 @@
+C:\Users\KESHAV-K-INTERN\Downloads\Asset\AssetManager\bin\Debug\net10.0\AssetManager.exe
+C:\Users\KESHAV-K-INTERN\Downloads\Asset\AssetManager\bin\Debug\net10.0\AssetManager.deps.json
+C:\Users\KESHAV-K-INTERN\Downloads\Asset\AssetManager\bin\Debug\net10.0\AssetManager.runtimeconfig.json
+C:\Users\KESHAV-K-INTERN\Downloads\Asset\AssetManager\bin\Debug\net10.0\AssetManager.dll
+C:\Users\KESHAV-K-INTERN\Downloads\Asset\AssetManager\bin\Debug\net10.0\AssetManager.pdb
+C:\Users\KESHAV-K-INTERN\Downloads\Asset\AssetManager\obj\Debug\net10.0\AssetManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KESHAV-K-INTERN\Downloads\Asset\AssetManager\obj\Debug\net10.0\AssetManager.AssemblyInfoInputs.cache
+C:\Users\KESHAV-K-INTERN\Downloads\Asset\AssetManager\obj\Debug\net10.0\AssetManager.AssemblyInfo.cs
+C:\Users\KESHAV-K-INTERN\Downloads\Asset\AssetManager\obj\Debug\net10.0\AssetManager.csproj.CoreCompileInputs.cache
+C:\Users\KESHAV-K-INTERN\Downloads\Asset\AssetManager\obj\Debug\net10.0\AssetManager.sourcelink.json
+C:\Users\KESHAV-K-INTERN\Downloads\Asset\AssetManager\obj\Debug\net10.0\AssetManager.dll
+C:\Users\KESHAV-K-INTERN\Downloads\Asset\AssetManager\obj\Debug\net10.0\refint\AssetManager.dll
+C:\Users\KESHAV-K-INTERN\Downloads\Asset\AssetManager\obj\Debug\net10.0\AssetManager.pdb
+C:\Users\KESHAV-K-INTERN\Downloads\Asset\AssetManager\obj\Debug\net10.0\AssetManager.genruntimeconfig.cache
+C:\Users\KESHAV-K-INTERN\Downloads\Asset\AssetManager\obj\Debug\net10.0\ref\AssetManager.dll
