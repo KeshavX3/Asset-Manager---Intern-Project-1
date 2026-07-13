@@ -273,39 +273,7 @@ dotnet run
 
 ---
 
-# 📸 Screenshots
 
-Create a folder named:
-
-```text
-screenshots
-```
-
-Example:
-
-```text
-screenshots
-│
-├── menu.png
-├── add-book.png
-├── display-assets.png
-```
-
-Then simply write:
-
-```md
-## Main Menu
-
-![Menu](screenshots/menu.png)
-
----
-
-## Display Assets
-
-![Display](screenshots/display-assets.png)
-```
-
----
 
 # 📈 Future Enhancements
 
